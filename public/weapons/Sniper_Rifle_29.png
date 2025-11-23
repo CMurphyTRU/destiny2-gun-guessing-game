@@ -1,0 +1,76 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8" />
+	<title>Bungie.net: Temporarily Offline for Maintenance</title>
+	<link type="text/css" rel="stylesheet" href="/css/error.css" />
+	<style>
+		
+		.message p
+		{
+			margin: 4px 0;
+			padding: 7px 0;
+
+			border-top: 1px solid #DDD;
+		}
+
+		.message p:first-child
+		{
+			border-top: 0;
+		}
+
+		.cf_box
+		{
+			text-align:center;
+		}
+		.container
+		{
+			height:800px;
+		}
+	</style>
+</head>
+<body>
+<header>
+	<a id="logo" href="/"></a>
+</header>
+<div class="container">
+	<h1>Temporarily Offline for Maintenance</h1>
+	<div class="message">
+		<p>Bungie.net needs a little break. We're pampering it with some much deserved maintenance.</p>
+
+		<p>Bungie.net a besoin de prendre une courte pause. Il se laisse présentement dorloter avec une maintenance bien méritée. 
+			Merci de repasser plus tard.</p>
+
+		<p>Bungie.net necesita un respiro. Estamos dándole el cariño necesario para mantenerla en perfecto estado.
+			Vuelve dentro de un rato.</p>
+
+		<p>Bungie.net braucht 'ne kleine Pause. Wir päppeln es mit wohlverdienter Wartung.</p>
+			
+		<p>In questo momento Bungie.net si sta prendendo un (meritato) momento di pausa, causa lavori in corso. Vi preghiamo di essere pazienti.</p>
+
+		<p>Bungie.net precisa de uma folga. Estamos mimando-a com uma merecida manutenção.</p>
+		
+		<p>Сайт Bungie.net устал и хочет немного отдохнуть.  Мы решили побаловать его заслуженным техобслуживанием.</p>
+		
+		<p>Bungie.net potrzebuje krótkiej przerwy.  Zasłużyło na chwilę relaksu w postaci przerwy technicznej.</p>
+		
+		<p>Bungie.netは一時休止中です。現在メンテナンス作業を行っています。</p>
+		
+		<p>Bungie.net需要休息一下。我们正在对其进行一些必要的维护。</p>
+				
+		<p>Bungie.net需要休息一下。我們正在執行必要的維護來呵護它。</p>
+						
+		<p>번지넷은 잠깐의 휴식이 필요합니다.  응당한 점검으로 번지넷에 충분한 휴식을 제공하고 있습니다.</p>				
+	</div>
+	<div class="footer">
+		<p>
+			<br />
+			Temporarily Offline for Maintenance
+	   
+		</p>
+		<div class="cf_box"></div>
+	</div>
+		
+</div>
+</body>
+</html>
